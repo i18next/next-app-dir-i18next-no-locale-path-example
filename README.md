@@ -17,3 +17,7 @@ The example was originally based on this [example](https://github.com/i18next/ne
 ## Maintained alternative
 
 This repository is kept for reference and is pinned to Next.js 14. Since v16, [next-i18next](https://github.com/i18next/next-i18next) supports the App Router no-locale-path (cookie-based) setup out of the box. For a maintained version of this pattern, see the [`app-router-no-locale-path` example](https://github.com/i18next/next-i18next/tree/master/examples/app-router-no-locale-path) and the [No-Locale-Path Mode documentation](https://github.com/i18next/next-i18next#no-locale-path-mode). Background: [next-i18next v16 announcement](https://www.locize.com/blog/next-i18next-v16?utm_source=next_app_dir_i18next_no_locale_path_example_readme&utm_medium=github&utm_campaign=readme).
+
+## Syncing with Locize
+
+The `migrateToLocize` and `syncLocales` scripts carry no API key: the locize-cli reads it from `LOCIZE_API_KEY` in the environment, or `apiKey` in a `.locize` file (gitignored).
